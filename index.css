@@ -94,6 +94,19 @@ a:hover {
     border-top: 4px solid var(--navy);
 }
 
+.identity-card .card-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(30%, 120px);
+    align-items: center;
+    gap: 1rem;
+}
+
+.lab-logo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .identity-block h1 {
     margin: 0 0 0.25rem;
     color: var(--navy);
@@ -179,14 +192,6 @@ a:hover {
 .contact-line {
     margin-bottom: 0.2rem;
     overflow-wrap: anywhere;
-}
-
-.lab-logo {
-    display: block;
-    width: 120px;
-    max-width: 72%;
-    height: auto;
-    margin: 0.45rem 0;
 }
 
 .profile-links {
