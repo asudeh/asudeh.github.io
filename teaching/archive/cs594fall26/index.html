@@ -182,13 +182,17 @@ This course explores advanced topics in Vector Databases and Retrieval-Augmented
 </table>
 </div>
 
-<h2>Some of the outstanding Programming Projects</h2>
 
-<table style="border-collapse: collapse; width: 100%;" border="1" cellpadding="10">
+<h2>Selected Programming Projects</h2>
+<p>
+The following projects showcase different approaches to vector indexing, multimodal retrieval, and AI-assisted pathology image analysis.</p>
+
+<table style="border-collapse: collapse; width: 100%;" 
+       border="1" cellpadding="10">
   <thead style="background-color: #f0f0f0;">
     <tr>
       <th>Student</th>
-      <th>Project Highlights</th>
+      <th>Project Description</th>
       <th>Video Demo</th>
       <th>Source Code</th>
     </tr>
@@ -196,51 +200,123 @@ This course explores advanced topics in Vector Databases and Retrieval-Augmented
   <tbody>
     <tr>
       <td>Shaunak Khedekar</td>
-      <td>Strong experimental depth, cross-modal search at scale,
-          index comparisons, and failure analysis.</td>
+      <td>A pathology image retrieval and description generation system
+          that integrates FAISS with SQLite. The system generates
+          descriptions with references to retrieved evidence and abstains
+          when retrieval confidence is low. The project studies the
+          performance of different vector indexes at scales of up to
+          200,000 vectors.</td>
       <td><a href="https://drive.google.com/file/d/1mXHMW-Ms7-PzOdqeyrNqNUS1GeQPykEh/view?usp=sharing"
              target="_blank" rel="noopener noreferrer">Watch</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-rag"
              target="_blank" rel="noopener noreferrer">GitHub</a></td>
     </tr>
+
     <tr>
       <td>Dhwani Chande</td>
-      <td>Rigorous controlled experiments, embedding comparisons,
-          baselines, and error analysis.</td>
+      <td>A pathology visual question-answering system that uses
+          PLIP and CLIP embeddings, Qdrant for vector retrieval,
+          and an LLM for answer generation. The project investigates
+          how embedding models, vector index configurations, and
+          retrieved evidence affect answer accuracy.</td>
       <td><a href="https://youtu.be/N14Llq519Xg"
              target="_blank" rel="noopener noreferrer">Watch</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-image-rag"
              target="_blank" rel="noopener noreferrer">GitHub</a></td>
     </tr>
+
     <tr>
       <td>Shreyas Chougule</td>
-      <td>Distinctive vector database contribution involving
-          patch-based retrieval, Backstitch, and index updates.</td>
+      <td>A pathology retrieval system that represents images using both
+          whole-image and local patch embeddings. It compares exact
+          search, HNSW, and Backstitch, investigating how repeated
+          updates to the vector database affect retrieval quality.
+          The system also estimates retrieval confidence.</td>
       <td><a href="https://uofi.box.com/s/0u9odfdmglgycd3ksuuohos1j68hxr49"
              target="_blank" rel="noopener noreferrer">Watch</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/PLIP_Lab"
              target="_blank" rel="noopener noreferrer">GitHub</a></td>
     </tr>
+
     <tr>
       <td>Dhru Prajapati</td>
-      <td>Strong system integration, multimodal retrieval,
-          multiple encoders, and a polished application.</td>
+      <td>An interactive pathology image description system built
+          over a collection of more than 10,000 images. It combines
+          embeddings from multiple models, including PLIP and CONCH,
+          uses ChromaDB for retrieval, and integrates LLaVA-Med
+          for description generation.</td>
       <td><a href="https://uofi.box.com/s/fm48rhaowwowjzh4rynpj2533bciq3m4"
              target="_blank" rel="noopener noreferrer">Watch</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-rag-image-description"
              target="_blank" rel="noopener noreferrer">GitHub</a></td>
     </tr>
+
     <tr>
       <td>Piyush Sonawane</td>
-      <td>Comparison of text-only and vision-language generation
-          using controlled retrieval experiments.</td>
+      <td>A pathology visual question-answering system that compares
+          text-based RAG with multimodal RAG using vision-language
+          models. The project uses PLIP and FAISS for image retrieval
+          and investigates when access to retrieved images and their
+          descriptions improves answer generation.</td>
       <td><a href="https://drive.google.com/file/d/1LVu95v6_01CXAgcWd8NfgBZ2Hy8Lj1oQ/view?usp=sharing"
              target="_blank" rel="noopener noreferrer">Watch</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathvqa-rag"
              target="_blank" rel="noopener noreferrer">GitHub</a></td>
     </tr>
+
+    <tr>
+      <td>Jaaswand Kutre</td>
+      <td>A pathology question-answering system built on a custom
+          NumPy-based vector database. It combines visual and textual
+          evidence using multimodal embeddings and employs a confidence
+          mechanism to decide when the available evidence is sufficient
+          to answer a question.</td>
+      <td><a href="https://youtu.be/dE6iRl17y6o"
+             target="_blank" rel="noopener noreferrer">Watch</a></td>
+      <td><a href="https://github.com/UIC-CS594-Fall2026/path-rag"
+             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+
+    <tr>
+      <td>Md Shihab Shahriar</td>
+      <td>A graph-based pathology image retrieval system that represents
+          detected image regions as nodes and their spatial relationships
+          as edges. The project explores combining conventional image
+          embeddings with graph similarity to account for the spatial
+          structure of pathology images.</td>
+      <td><a href="https://youtu.be/O6UG9WtgTEc"
+             target="_blank" rel="noopener noreferrer">Watch</a></td>
+      <td><a href="https://github.com/UIC-CS594-Fall2026/patho-cell-graph-retrieval"
+             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+
+    <tr>
+      <td>Khoi Viet Le</td>
+      <td>A medical visual question-answering system using MedGemma
+          and PLIP embeddings. The project compares image-to-image
+          and image-to-text retrieval and investigates how different
+          sources of image descriptions affect the quality of generated
+          answers.</td>
+      <td><a href="https://drive.google.com/file/d/1CRgsqprbmIl17Yrb0E9qt-chfzUKZ3Ru/view?usp=sharing"
+             target="_blank" rel="noopener noreferrer">Watch</a></td>
+      <td><a href="https://github.com/UIC-CS594-Fall2026/NewPathVQA-RAG-comparison"
+             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
+    <tr>
+    <td>Yash Dhore</td>
+    <td>A pathology visual question-answering system that generates
+        image captions using a local language model and indexes
+        their textual embeddings alongside PLIP image embeddings.
+        The project investigates description-based retrieval as
+        an alternative to direct visual similarity search.</td>
+    <td><a href="https://drive.google.com/file/d/1RfYY08joTkGSpc9MN-8XHP1M-Hgvdb5C/view?usp=sharing"
+            target="_blank" rel="noopener noreferrer">Watch</a></td>
+    <td><a href="https://github.com/UIC-CS594-Fall2026/streamlit-pathvqa-rag"
+            target="_blank" rel="noopener noreferrer">GitHub</a></td>
+    </tr>
   </tbody>
 </table>
+<p></p>
 </div>
 
 </body>
