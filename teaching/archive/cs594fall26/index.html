@@ -1,78 +1,67 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>CS 594 -- Fall 2026</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CS 594: Vector Databases at UIC, Fall 2026. Course schedule, learning materials, research outcomes, and selected programming projects.">
+<title>CS 594: Vector Databases | Fall 2026</title>
 <link rel="icon" type="image/png" href="UICVectorDB-Fall26-sqlogo.png">
-
-<!-- Bootstrap CSS -->
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<style>
-.course-logo {
-    display: block;
-    width: 560px;
-    max-width: 90%;
-    height: auto;
-    margin: 0 auto 1.5rem;
-}
-.course-material {
-    color: #6f2c91;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
-}
-.course-material:hover,
-.course-material:focus {
-    color: #491d60;
-}
-.course-material:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 3px;
-}
-</style>
+<link rel="stylesheet" href="course.css">
 </head>
-
-<body>
-<div class="container">
-<div class="jumbotron jumbotron-fluid text-center">
-<img class="course-logo" src="UICVectorDBLogo.png" alt="UIC VectorDB">
-<h1 class="display-4">CS 594: Vector Databases</h1>
-<p class="lead">Fall 2026: M-W 9:30 am -- 10:45 am, CDRLC 1409</p>
-<hr class="my-4">
-
-<dl class="lead" style="text-align: left;padding-left: 10pt;">
-<dt>Instructor:</dt>
-<dd>Abolfazl Asudeh</dd>
-<dd><i>Office:</i> CDRLC 5452 (<a href="mailto:asudeh@uic.edu">email</a>, <a href="https://www.cs.uic.edu/~asudeh/">home page</a>)</dd>
-<dd><i>Office Hours:</i> M, 1:00 pm-3:00 pm.</dd>
-</dl>
-<hr class="my-4">
-    <div class="lead" style="text-align: left;padding-left: 10pt;">
-        <a href="CS594_VecDB_ResearchProject.pdf" target="_blank">Potential Research Project Directions</a></br>
-        <p><b>Acknowledgment:</b> <a href="https://www.chameleoncloud.org/">Chameleon Cloud</a> sponsored the research projects by providing computational resources (allocation ID: CHI-261767).</p>
-        <hr/>
-        <a href="CS594_VecDB_ProgrammingProject.pdf" target="_blank">Programming Project Instructions</a></br>
-        <a href="https://github.com/UIC-CS594-Fall2026" target="_blank">Programming Projects Repository</a></br>
-        <hr/>
-        <a href="CS594_VectorDB_CourseProposal.pdf">Course Proposal</a>
+<body id="top">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="course-header page-width">
+    <img class="course-logo" src="UICVectorDBLogo.png" alt="UIC VectorDB">
+    <p class="eyebrow">University of Illinois Chicago · Fall 2026</p>
+    <h1>CS 594: Vector Databases</h1>
+    <p class="course-subtitle">Advanced topics in vector search, database systems, and retrieval-augmented generation.</p>
+    <p class="meeting-info"><span>Monday &amp; Wednesday</span><span>9:30–10:45 am</span><span>CDRLC 1409</span></p>
+</header>
+<nav class="section-nav" aria-label="On this page">
+    <div class="page-width nav-inner">
+        <span class="nav-label">On this page</span>
+        <a href="#course-schedule">Course schedule</a>
+        <a href="#research-project-outcomes">Research project outcomes</a>
+        <a href="#selected-programming-projects">Selected programming projects</a>
     </div>
-
-<hr class="my-4">
-<div class="lead" style="text-align: left;padding-left: 10pt;">
-<b>Course Description:</b>
+</nav>
+<main id="main-content" class="page-width">
+    <div class="overview-grid">
+        <section class="info-panel" aria-labelledby="instructor-heading">
+            <h2 id="instructor-heading">Instructor &amp; office hours</h2>
+            <p class="instructor-name">Abolfazl Asudeh</p>
+            <dl class="course-details">
+                <dt>Office</dt><dd>CDRLC 5452</dd>
+                <dt>Office hours</dt><dd>Monday, 1:00–3:00 pm</dd>
+            </dl>
+            <p class="contact-links"><a href="mailto:asudeh@uic.edu">Email instructor</a><a href="https://www.cs.uic.edu/~asudeh/">Faculty home page</a></p>
+        </section>
+        <section class="info-panel" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">Course resources</h2>
+            <ul class="resource-links">
+                <li><a href="CS594_VecDB_ResearchProject.pdf">Potential research project directions <span>PDF</span></a></li>
+                <li><a href="CS594_VecDB_ProgrammingProject.pdf">Programming project instructions <span>PDF</span></a></li>
+                <li><a href="https://github.com/UIC-CS594-Fall2026">Programming projects repository <span>GitHub</span></a></li>
+                <li><a href="CS594_VectorDB_CourseProposal.pdf">Course proposal <span>PDF</span></a></li>
+            </ul>
+        </section>
+    </div>
+    <section class="course-description" aria-labelledby="about-heading">
+        <p class="eyebrow">About the course</p>
+        <h2 id="about-heading">From embeddings to intelligent retrieval</h2>
 <p>
 The rapid rise of large language models (LLMs) and Retrieval-Augmented Generation (RAG) for tasks such as information retrieval, question answering, and knowledge-intensive reasoning, together with the increasing prevalence of large-scale unstructured data, has driven the emergence of vector database management systems. These systems are designed to extend traditional database architectures by efficiently storing, indexing, and querying vector representations such as embeddings, which are central to modern machine learning and AI-driven applications.
 </p>
 <p>
 This course explores advanced topics in Vector Databases and Retrieval-Augmented Generation (RAG), with a focus on the underlying data structures, algorithms, and system designs. Students will learn about information retrieval fundamentals, embedding models, vector database architectures, indexing techniques for high-dimensional data, and modern approaches for efficient query processing in vector databases. The course also covers other data models, such as knowledge graphs, and a practical implementation of RAG pipelines using vector databases.
 </p>
-</div>
-</div>
-</div>
-
-<div class="container">
-<h3 class="alert alert-info" role="alert"> Course Schedule</h3>
-<div class="table-responsive">
-<table class="table">
+        <p class="acknowledgment"><strong>Research support.</strong> <a href="https://www.chameleoncloud.org/">Chameleon Cloud</a> sponsored the research projects by providing computational resources (allocation ID: CHI-261767).</p>
+    </section>
+    <section class="content-section" aria-labelledby="course-schedule">
+        <div class="section-heading"><div><p class="eyebrow">01 / Learning materials</p><h2 id="course-schedule" tabindex="-1">Course Schedule</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">Weekly topics, lecture materials, and further reading.</p>
+        <div class="table-responsive" role="region" aria-label="Course schedule table" tabindex="0">
+        <table class="schedule-table" aria-labelledby="course-schedule">
 <thead>
 <tr>
 <th scope="col">Week</th>
@@ -147,14 +136,16 @@ This course explores advanced topics in Vector Databases and Retrieval-Augmented
 <tr><th scope="row">15</th><td>M. 11/30</td><td>Student Project Presentations / Research Discussions</td><td></td><td></td></tr>
 <tr><th scope="row"></th><td>W. 12/2</td><td>Student Project Presentations / Course Wrap-up</td><td></td><td></td></tr>
 </tbody>
-</table>
-</div>
-</div>
 
-<div class="container">
-<h3 class="alert alert-info" id="research-project-outcomes">Research Project Outcomes</h3>
-<div class="table-responsive">
-<table class="table" aria-labelledby="research-project-outcomes">
+        </table>
+        </div>
+    </section>
+    <section class="content-section" aria-labelledby="research-project-outcomes">
+        <div class="section-heading"><div><p class="eyebrow">02 / Student research</p><h2 id="research-project-outcomes" tabindex="-1">Research Project Outcomes</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">Explore student research on vector search, indexing, and retrieval. Select a title to read the final report.</p>
+        <div class="table-responsive" role="region" aria-label="Research project reports table" tabindex="0">
+        <table class="research-table" aria-labelledby="research-project-outcomes">
+
 <thead>
 <tr><th scope="col">Authors</th><th scope="col">Title</th></tr>
 </thead>
@@ -179,22 +170,21 @@ This course explores advanced topics in Vector Databases and Retrieval-Augmented
 <tr><td>Angela Santhosh George, Yash Manohar Yeole</td><td><a href="FinalReports/yeoleyashmanohar_22043_3773861_vdb_r_prj.pdf">Exact Vector Similarity Joins: How PQ Codes Cut Disk Reads Without Losing a Single Match</a></td></tr>
 <tr><td>Varian Zhou</td><td><a href="FinalReports/zhouhongliang_LATE_55974_3783893_cs594_report_acm.pdf">Re-embedding Order Matters More than the Query Adapter When Upgrading the Embedding Model of a Vector Database</a></td></tr>
 </tbody>
-</table>
-</div>
 
-
-<h2>Selected Programming Projects</h2>
-<p>
-The following projects showcase different approaches to vector indexing, multimodal retrieval, and AI-assisted pathology image analysis.</p>
-
-<table style="border-collapse: collapse; width: 100%;" 
-       border="1" cellpadding="10">
-  <thead style="background-color: #f0f0f0;">
+        </table>
+        </div>
+    </section>
+    <section class="content-section" aria-labelledby="selected-programming-projects">
+        <div class="section-heading"><div><p class="eyebrow">03 / Systems in practice</p><h2 id="selected-programming-projects" tabindex="-1">Selected Programming Projects</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">The following projects showcase different approaches to vector indexing, multimodal retrieval, and AI-assisted pathology image analysis.</p>
+        <div class="table-responsive" role="region" aria-label="Selected programming projects table" tabindex="0">
+        <table class="projects-table" aria-labelledby="selected-programming-projects">
+  <thead>
     <tr>
-      <th>Student</th>
-      <th>Project Description</th>
-      <th>Video Demo</th>
-      <th>Source Code</th>
+      <th scope="col">Student</th>
+      <th scope="col">Project Description</th>
+      <th scope="col">Video Demo</th>
+      <th scope="col">Source Code</th>
     </tr>
   </thead>
   <tbody>
@@ -207,9 +197,9 @@ The following projects showcase different approaches to vector indexing, multimo
           performance of different vector indexes at scales of up to
           200,000 vectors.</td>
       <td><a href="https://drive.google.com/file/d/1mXHMW-Ms7-PzOdqeyrNqNUS1GeQPykEh/view?usp=sharing"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-rag"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -220,9 +210,9 @@ The following projects showcase different approaches to vector indexing, multimo
           how embedding models, vector index configurations, and
           retrieved evidence affect answer accuracy.</td>
       <td><a href="https://youtu.be/N14Llq519Xg"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-image-rag"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -233,9 +223,9 @@ The following projects showcase different approaches to vector indexing, multimo
           updates to the vector database affect retrieval quality.
           The system also estimates retrieval confidence.</td>
       <td><a href="https://uofi.box.com/s/0u9odfdmglgycd3ksuuohos1j68hxr49"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/PLIP_Lab"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -246,9 +236,9 @@ The following projects showcase different approaches to vector indexing, multimo
           uses ChromaDB for retrieval, and integrates LLaVA-Med
           for description generation.</td>
       <td><a href="https://uofi.box.com/s/fm48rhaowwowjzh4rynpj2533bciq3m4"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathology-rag-image-description"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -259,9 +249,9 @@ The following projects showcase different approaches to vector indexing, multimo
           and investigates when access to retrieved images and their
           descriptions improves answer generation.</td>
       <td><a href="https://drive.google.com/file/d/1LVu95v6_01CXAgcWd8NfgBZ2Hy8Lj1oQ/view?usp=sharing"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/pathvqa-rag"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -272,9 +262,9 @@ The following projects showcase different approaches to vector indexing, multimo
           mechanism to decide when the available evidence is sufficient
           to answer a question.</td>
       <td><a href="https://youtu.be/dE6iRl17y6o"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/path-rag"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -285,9 +275,9 @@ The following projects showcase different approaches to vector indexing, multimo
           embeddings with graph similarity to account for the spatial
           structure of pathology images.</td>
       <td><a href="https://youtu.be/O6UG9WtgTEc"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/patho-cell-graph-retrieval"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
 
     <tr>
@@ -298,9 +288,9 @@ The following projects showcase different approaches to vector indexing, multimo
           sources of image descriptions affect the quality of generated
           answers.</td>
       <td><a href="https://drive.google.com/file/d/1CRgsqprbmIl17Yrb0E9qt-chfzUKZ3Ru/view?usp=sharing"
-             target="_blank" rel="noopener noreferrer">Watch</a></td>
+             target="_blank" rel="noopener noreferrer">Watch demo</a></td>
       <td><a href="https://github.com/UIC-CS594-Fall2026/NewPathVQA-RAG-comparison"
-             target="_blank" rel="noopener noreferrer">GitHub</a></td>
+             target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
     <tr>
     <td>Yash Dhore</td>
@@ -310,14 +300,16 @@ The following projects showcase different approaches to vector indexing, multimo
         The project investigates description-based retrieval as
         an alternative to direct visual similarity search.</td>
     <td><a href="https://drive.google.com/file/d/1RfYY08joTkGSpc9MN-8XHP1M-Hgvdb5C/view?usp=sharing"
-            target="_blank" rel="noopener noreferrer">Watch</a></td>
+            target="_blank" rel="noopener noreferrer">Watch demo</a></td>
     <td><a href="https://github.com/UIC-CS594-Fall2026/streamlit-pathvqa-rag"
-            target="_blank" rel="noopener noreferrer">GitHub</a></td>
+            target="_blank" rel="noopener noreferrer">View code</a></td>
     </tr>
   </tbody>
-</table>
-<p></p>
-</div>
 
+        </table>
+        </div>
+    </section>
+</main>
+<footer class="page-width course-footer"><span>CS 594 · Vector Databases · Fall 2026</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

@@ -1,0 +1,102 @@
+:root {
+    color-scheme: light;
+    --navy: #09233f;
+    --red: #b6092d;
+    --ink: #26364a;
+    --muted: #56657a;
+    --line: #dce3eb;
+    --blue: #164f8c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+body {
+    margin: 0;
+    border-top: 5px solid var(--red);
+    background: #f6f8fb;
+    color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+a { color: var(--blue); text-underline-offset: .2em; }
+a:hover { color: var(--red); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+h1, h2 { color: var(--navy); line-height: 1.2; letter-spacing: -.025em; }
+h1 { margin: .5rem 0 .85rem; font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 750; }
+h2 { margin: 0; font-size: clamp(1.5rem, 3vw, 2rem); }
+p { margin: 0 0 1rem; }
+.page-width { width: min(1200px, calc(100% - 3rem)); margin-inline: auto; }
+.skip-link { position: fixed; top: -8rem; left: 1rem; z-index: 10; background: white; padding: .75rem 1rem; }
+.skip-link:focus { top: 1rem; }
+.course-header { padding-block: 2.5rem 2rem; }
+.course-logo { display: block; width: 340px; max-width: 80%; height: auto; margin: 0 0 1.25rem -.5rem; }
+.eyebrow { color: var(--red); text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; font-weight: 750; margin-bottom: .6rem; }
+.course-subtitle { color: var(--muted); max-width: 48rem; font-size: 1.125rem; }
+.meeting-info { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 1.25rem 0 0; font-weight: 600; font-size: .9rem; }
+.section-nav { position: sticky; top: 0; z-index: 5; background: #fff; border-block: 1px solid var(--line); box-shadow: 0 3px 10px #09233f06; }
+.nav-inner { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .6rem; padding-block: .8rem; }
+.nav-label { color: var(--muted); font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin-right: .6rem; }
+.section-nav a { padding: .5rem .75rem; border-radius: 5px; text-decoration: none; font-size: .875rem; font-weight: 650; }
+.section-nav a:hover, .section-nav a:focus-visible { background: #edf3f9; color: var(--navy); }
+.overview-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 1.5rem; margin-block: 2rem; }
+.info-panel { padding: 1.6rem 1.75rem; background: white; border: 1px solid var(--line); border-radius: 10px; }
+.info-panel h2 { font-size: 1.15rem; margin-bottom: 1rem; }
+.instructor-name { font-weight: 650; font-size: 1.1rem; margin-bottom: .65rem; }
+.course-details { display: grid; grid-template-columns: max-content 1fr; gap: .3rem 1rem; margin: 0 0 1rem; font-size: .9rem; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+.contact-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 0; font-size: .875rem; }
+.resource-links { list-style: none; padding: 0; margin: 0; }
+.resource-links li + li { border-top: 1px solid #edf0f5; }
+.resource-links a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem 0; font-size: .9rem; }
+.resource-links span { color: var(--muted); font-size: .7rem; font-weight: 650; text-decoration: none; }
+.course-description { padding: 1rem 0 0; max-width: 58rem; }
+.course-description h2 { margin-bottom: 1.25rem; }
+.acknowledgment { margin-top: 1.5rem; border-left: 3px solid var(--red); padding: .75rem 1rem; background: #edf1f6; font-size: .875rem; }
+.content-section { margin-top: 3.5rem; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; }
+.back-link { flex-shrink: 0; font-size: .8rem; margin-bottom: .2rem; }
+.section-intro { color: var(--muted); margin-top: .85rem; max-width: 52rem; }
+.table-responsive { overflow-x: auto; background: white; border: 1px solid var(--line); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.6; text-align: left; }
+th, td { padding: 1rem; vertical-align: top; overflow-wrap: break-word; }
+thead { background: var(--navy); color: white; }
+thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; font-weight: 650; }
+tbody tr + tr { border-top: 1px solid var(--line); }
+tbody tr:nth-child(even) { background: #f7f9fc; }
+tbody tr:hover { background: #edf3f9; }
+.schedule-table { min-width: 850px; }
+.schedule-table th:first-child { width: 5%; }
+.schedule-table td:nth-child(2) { width: 10%; }
+.schedule-table td:nth-child(3) { width: 29%; }
+.schedule-table td:nth-child(4) { width: 21%; }
+.course-material { color: #693184; font-weight: 650; }
+.course-material:hover { color: #461b5c; }
+.research-table td:first-child { width: 29%; color: var(--muted); }
+.research-table td:last-child a { font-weight: 600; }
+.projects-table { min-width: 700px; }
+.projects-table td:first-child { width: 17%; font-weight: 650; }
+.projects-table td:nth-child(2) { width: 57%; }
+.projects-table td:nth-child(n+3) { width: 13%; white-space: nowrap; }
+.projects-table td:nth-child(n+3) a { display: inline-block; padding: .35rem .6rem; border: 1px solid #c6d4e5; border-radius: 5px; font-weight: 600; text-decoration: none; background: white; }
+.projects-table td:nth-child(n+3) a:hover { border-color: var(--red); }
+.course-footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding-block: 1.5rem; margin-top: 3.5rem; color: var(--muted); font-size: .8rem; }
+@media (max-width: 700px) {
+    html { scroll-padding-top: 2rem; }
+    .page-width { width: calc(100% - 2rem); }
+    .course-header { padding-block: 1.5rem; }
+    .course-logo { width: 280px; }
+    .section-nav { position: static; }
+    .nav-inner { display: grid; gap: .15rem; }
+    .nav-label { padding: .25rem .75rem; }
+    .section-nav a { padding-block: .65rem; }
+    .overview-grid { grid-template-columns: 1fr; gap: 1rem; margin-block: 1.5rem; }
+    .info-panel { padding: 1.25rem; }
+    .content-section { margin-top: 2.5rem; }
+    .section-heading { align-items: start; }
+    .back-link { font-size: .75rem; }
+    .research-table th, .research-table td { padding: .8rem; }
+    .research-table td:first-child { width: 34%; }
+    .course-footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
