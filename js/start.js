@@ -3,10 +3,10 @@ const sitePagesForSitemap = [
   'pub.htm',
   'awards.htm',
   'services.htm',
-  'teaching/archive.html',
-  'teaching/archive/cs516spring25/index.html',
-  'teaching/archive/cs501fall21/index.html',
-  'teaching/archive/cs480fall25/index.html'
+  'teaching/sections.html',
+  'teaching/sections/cs516spring25/index.html',
+  'teaching/sections/cs501fall21/index.html',
+  'teaching/sections/cs480fall25/index.html'
 ];
 
 const mainNavLinks = [
@@ -44,10 +44,10 @@ const projectDropdownLinks = [
 ];
 
 const teachingDropdownLinks = [
-  { href: 'teaching/archive/cs594fall26/index.html', label: 'CS594 (Vector Databases) Fall 2026' },
-  { href: 'teaching/archive/cs516spring25/index.html', label: 'CS516 (Algorithmic Fairness) Spring 2025' },
-  { href: 'teaching/archive/cs501fall21/index.html', label: 'CS501  (Algorithms II) Fall 2021' },
-  { href: 'teaching/archive/cs480fall25/index.html', label: 'CS480  (Database Systems) Fall 2025' }
+  { href: 'teaching/sections/cs594fall26/index.html', label: 'CS594 (Vector Databases) Fall 2026' },
+  { href: 'teaching/sections/cs516spring25/index.html', label: 'CS516 (Algorithmic Fairness) Spring 2025' },
+  { href: 'teaching/sections/cs501fall21/index.html', label: 'CS501  (Algorithms II) Fall 2021' },
+  { href: 'teaching/sections/cs480fall25/index.html', label: 'CS480  (Database Systems) Fall 2025' }
 ];
 
 const secondaryNavLinks = [
@@ -88,7 +88,7 @@ st += navItem(link, path);
 //st += '      <a class="nav-link" target="_blank" href="https://medium.com/@a.asudeh">Research Blog<span class="sr-only">(current)</span></a> ';
 //st += '    </li> ';
 //st += '    <li class="nav-item active"> ';
-//st += '      <a class="nav-link" href="'+path+'teaching/archive.html">Teaching<span class="sr-only">(current)</span></a> ';
+//st += '      <a class="nav-link" href="'+path+'teaching/sections.html">Teaching<span class="sr-only">(current)</span></a> ';
 //st += '    </li> ';
 st+= '     <li class="nav-item dropdown">';
 st+= '        <a class="nav-link dropdown-toggle" id="fundedProjectsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">';
@@ -109,7 +109,7 @@ for (const link of teachingDropdownLinks) {
 st+= dropdownItem(link, path);
 }
 st+= '          <hr>';
-st+= '          <a class="dropdown-item" href="'+path+'teaching/archive.html" target="_blank">Archive</a>';
+st+= '          <a class="dropdown-item" href="'+path+'teaching/sections.html" target="_blank">Sections</a>';
 st+= '        </div>';
 st += '    </li> ';
 for (const link of secondaryNavLinks) {
