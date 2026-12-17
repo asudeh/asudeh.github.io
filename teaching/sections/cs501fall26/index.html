@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CS 501: Computer Algorithms II at UIC, Fall 2026. Course information and class notes on NP-completeness, approximation algorithms, and randomized algorithms.">
+<title>CS 501: Computer Algorithms II | Fall 2026</title>
+<link rel="stylesheet" href="course.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="course-header page-width">
+    <p class="eyebrow">University of Illinois Chicago · Fall 2026</p>
+    <h1>CS 501: Computer Algorithms II</h1>
+    <p class="course-subtitle">Complexity, approximation, and randomness in advanced algorithm design.</p>
+    <p class="meeting-info"><span>Monday &amp; Wednesday</span><span>11:00 am–12:30 pm</span><span>CDRLC 2411</span></p>
+</header>
+<nav class="section-nav" aria-label="On this page">
+    <div class="page-width nav-inner">
+        <span class="nav-label">On this page</span>
+        <a href="#course-schedule">Schedule &amp; notes</a>
+        <a href="#part-i">Part I: NP-completeness</a>
+        <a href="#part-ii">Part II: Approximation</a>
+        <a href="#part-iii">Part III: Randomized</a>
+    </div>
+</nav>
+<main id="main-content" class="page-width">
+    <div class="overview-grid">
+        <section class="info-panel" aria-labelledby="instructor-heading">
+            <h2 id="instructor-heading">Instructor &amp; office hours</h2>
+            <p class="instructor-name">Abolfazl (Abol) Asudeh</p>
+            <dl class="course-details">
+                <dt>Office</dt><dd>CDRLC 5452</dd>
+                <dt>Office hours</dt><dd>Monday, 1:00–3:00 pm</dd>
+                <dt>Format</dt><dd>In-person lecture and discussion</dd>
+            </dl>
+            <p class="contact-links"><a href="mailto:asudeh@uic.edu">Email instructor</a><a href="../../../index.htm">Faculty home page</a></p>
+        </section>
+        <section class="info-panel" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">Course resources</h2>
+            <ul class="resource-links">
+                <li><a href="CS501-Fall26-Syllabus.pdf">Course syllabus <span>PDF</span></a></li>
+                <li><a href="CS501_Course_Topics.pdf">Course topics <span>PDF</span></a></li>
+                <li><a href="#part-i">Class notes by course part <span>15 PDFs</span></a></li>
+                <li><a href="../cs501fall21/index.html">Fall 2021 course archive <span>Previous offering</span></a></li>
+            </ul>
+        </section>
+    </div>
+    <section class="course-description" aria-labelledby="about-heading">
+        <p class="eyebrow">About the course</p>
+        <h2 id="about-heading">Designing algorithms beyond exact solutions</h2>
+        <p>This course explores advanced models of computation and techniques for designing and analyzing algorithms, with applications in data mining, big data exploration, data science, and social networks. A brief review of NP-completeness establishes the limits of efficient computation, followed by approximation algorithms for intractable optimization problems and randomized techniques for efficient computation.</p>
+        <p><strong>Prerequisites:</strong> CS/MCS 401, CS 251, MCS 360, or equivalent.</p>
+    </section>
+    <section class="content-section" aria-labelledby="course-schedule">
+        <div class="section-heading"><div><p class="eyebrow">Learning materials</p><h2 id="course-schedule" tabindex="-1">Course schedule &amp; class notes</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">Classes meet Monday and Wednesday, 11:00 am–12:30 pm, in CDRLC 2411. The course follows the three parts below; notes are listed in teaching order. Check Canvas for announcements, assignment deadlines, and exam arrangements.</p>
+        <section class="notes-section" aria-labelledby="part-i">
+            <div class="part-heading"><p class="eyebrow">Part I</p><h3 id="part-i" tabindex="-1">NP-completeness review</h3><p>A short review of complexity classes, polynomial-time reductions, and NP-complete problems.</p></div>
+            <div class="table-responsive" role="region" aria-label="Part I class notes" tabindex="0">
+                <table class="notes-table" aria-labelledby="part-i">
+                    <thead><tr><th scope="col">Topic</th><th scope="col">Coverage</th><th scope="col">Materials</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Complexity classes and NP-completeness</th><td>Decision and optimization problems, P and NP, reductions, and NP-completeness.</td><td><a class="course-material" href="PartI-NPC-ClassNotes-Fall26.pdf" aria-label="Class notes: Complexity classes and NP-completeness (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="notes-section" aria-labelledby="part-ii">
+            <div class="part-heading"><p class="eyebrow">Part II</p><h3 id="part-ii" tabindex="-1">Approximation algorithms</h3><p>Algorithms with provable guarantees for computationally hard optimization problems.</p></div>
+            <div class="table-responsive" role="region" aria-label="Part II class notes" tabindex="0">
+                <table class="notes-table" aria-labelledby="part-ii">
+                    <thead><tr><th scope="col">Topic</th><th scope="col">Coverage</th><th scope="col">Materials</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Introduction to approximation</th><td>Approximation ratios, vertex cover, and traveling salesperson problems.</td><td><a class="course-material" href="PartII-Approximation-1.pdf" aria-label="Class notes: Introduction to approximation (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Greedy approximation</th><td>Set cover and the analysis of greedy algorithms.</td><td><a class="course-material" href="PartII-Approximation-2-Greedy.pdf" aria-label="Class notes: Greedy approximation (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Linear programming and LP relaxation</th><td>Integer and linear programming; approximation through relaxation and rounding.</td><td><a class="course-material" href="PartII-Approximation-3-LPRelaxation.pdf" aria-label="Class notes: Linear programming and LP relaxation (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Fully polynomial-time approximation schemes</th><td>An FPTAS for subset sum.</td><td><a class="course-material" href="PartII-Approximation-4-FPTAS-2026.pdf" aria-label="Class notes: Fully polynomial-time approximation schemes (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Submodular optimization</th><td>Monotone submodular functions, maximum k-cover, and greedy guarantees.</td><td><a class="course-material" href="PartII-Approximation-5-Submodular.pdf" aria-label="Class notes: Submodular optimization (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="notes-section" aria-labelledby="part-iii">
+            <div class="part-heading"><p class="eyebrow">Part III</p><h3 id="part-iii" tabindex="-1">Randomized algorithms</h3><p>Randomness as an algorithm design tool, from expected running time to high-probability guarantees.</p></div>
+            <div class="table-responsive" role="region" aria-label="Part III class notes" tabindex="0">
+                <table class="notes-table" aria-labelledby="part-iii">
+                    <thead><tr><th scope="col">Topic</th><th scope="col">Coverage</th><th scope="col">Materials</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Introduction and randomized quicksort</th><td>Randomized algorithms, Las Vegas algorithms, and expected running time.</td><td><a class="course-material" href="PartIII-1%3AIntro-RandQuickSort.pdf" aria-label="Class notes: Introduction and randomized quicksort (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Randomized minimum cut</th><td>Random contraction and success probability.</td><td><a class="course-material" href="PartIII-2%3ARand-MinCut.pdf" aria-label="Class notes: Randomized minimum cut (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Occupancy problems and tail inequalities</th><td>Balls into bins, Markov inequality, and Chebyshev inequality.</td><td><a class="course-material" href="PartIII-3%3AOccupancy%20Problem.pdf" aria-label="Class notes: Occupancy problems and tail inequalities (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Chernoff bounds</th><td>Concentration bounds and their applications.</td><td><a class="course-material" href="PartIII%3A4-ChernoffBound.pdf" aria-label="Class notes: Chernoff bounds (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">The probabilistic method and randomized rounding</th><td>Using probability and LP relaxation to design approximation algorithms.</td><td><a class="course-material" href="PartIII%3A5-RandomizedRound-2026.pdf" aria-label="Class notes: The probabilistic method and randomized rounding (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Markov chains</th><td>Random walks, randomized 2-SAT, and hitting, cover, and mixing times.</td><td><a class="course-material" href="PartIII%3A6-MarkovChain.pdf" aria-label="Class notes: Markov chains (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Randomized matrix multiplication</th><td>Monte Carlo approximation of matrix products.</td><td><a class="course-material" href="PartIII%3A7-MatrixMul.pdf" aria-label="Class notes: Randomized matrix multiplication (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Locality-sensitive hashing</th><td>Randomized hashing for approximate near-neighbor search.</td><td><a class="course-material" href="PartIII%3A8-LSH.pdf" aria-label="Class notes: Locality-sensitive hashing (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                        <tr><th scope="row">Bonus: sampling algorithms</th><td>Inverse CDF, accept–reject, reservoir sampling, and Metropolis–Hastings.</td><td><a class="course-material" href="PartIII%3ABonus-Sampling.pdf" aria-label="Class notes: Bonus: sampling algorithms (PDF)">Class notes <span class="file-type">PDF</span></a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </section>
+    <section class="content-section" aria-labelledby="references-heading">
+        <div class="section-heading"><div><p class="eyebrow">Further study</p><h2 id="references-heading">Textbooks &amp; references</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <div class="reference-grid">
+            <section class="info-panel"><h3>NP-completeness</h3><ul>
+                <li>Cormen, Leiserson, Rivest, and Stein. <cite>Introduction to Algorithms</cite>, Chapter 34 (2009 or later).</li>
+                <li>Garey and Johnson. <cite>Computers and Intractability: A Guide to the Theory of NP-Completeness</cite> (1979).</li>
+            </ul></section>
+            <section class="info-panel"><h3>Approximation algorithms</h3><ul>
+                <li>Cormen et al. <cite>Introduction to Algorithms</cite>, Chapter 35 (2009 or later).</li>
+                <li>Vijay V. Vazirani. <cite>Approximation Algorithms</cite>.</li>
+                <li>David Williamson and David Shmoys. <cite>The Design of Approximation Algorithms</cite>.</li>
+            </ul></section>
+            <section class="info-panel"><h3>Randomized algorithms</h3><ul>
+                <li>Rajeev Motwani and Prabhakar Raghavan. <cite>Randomized Algorithms</cite> (1995).</li>
+                <li>Kleinberg and Tardos. <cite>Algorithm Design</cite> (2006), an additional course reference.</li>
+            </ul></section>
+        </div>
+    </section>
+</main>
+<footer class="page-width course-footer"><span>CS 501 · Computer Algorithms II · Fall 2026</span><a href="../../sections.html">All courses</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
