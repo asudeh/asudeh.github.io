@@ -37,8 +37,8 @@ const projectDropdownLinks = [
     absolute: true
   },
   {
-    href: 'https://www.cs.uic.edu/~indexlab/vectordb/index.html',
-    label: 'VectorDB: Efficient Vector Data Retrieval',
+    href: 'https://uic-indexlab.github.io/vectordb/',
+    label: 'rVecDb: Relational-Vector Databases',
     absolute: true
   }
 ];
