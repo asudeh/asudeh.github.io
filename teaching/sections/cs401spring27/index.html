@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CS 401: Computer Algorithms I at UIC, Spring 2027. Detailed lecture schedule, slides, class notes, homework dates, and exam information.">
+<title>CS 401: Computer Algorithms I | Spring 2027</title>
+<link rel="stylesheet" href="course.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="course-header page-width">
+    <p class="eyebrow">University of Illinois Chicago · Spring 2027</p>
+    <h1>CS 401: Computer Algorithms I</h1>
+    <p class="course-subtitle">Designing efficient algorithms. Proving why they work. Understanding their limits.</p>
+    <p class="meeting-info"><span>Monday &amp; Wednesday</span><span>9:30–11:00 am</span><span>Lecture Center Building C · Room C001</span></p>
+    <p class="term-info">First meeting: Monday, January 11, 2027 · All times are Chicago local time.</p>
+</header>
+<nav class="section-nav" aria-label="On this page"><div class="page-width nav-inner">
+    <span class="nav-label">On this page</span>
+    <a href="#course-schedule">Detailed schedule</a><a href="#course-sections">Course sections &amp; materials</a><a href="#assignments">Assignments &amp; exams</a><a href="#resources">Resources</a>
+</div></nav>
+<main id="main-content" class="page-width">
+    <div class="overview-grid">
+        <section class="info-panel" aria-labelledby="instructor-heading">
+            <h2 id="instructor-heading">Instructor &amp; office hours</h2>
+            <p class="instructor-name">Abolfazl (Abol) Asudeh</p>
+            <dl class="course-details"><dt>Office</dt><dd>CDRLC 5452</dd><dt>Office hours</dt><dd>Monday &amp; Wednesday, 11:00 am–12:00 pm<br>In person, CDRLC 5452</dd></dl>
+            <p class="contact-links"><a href="mailto:asudeh@uic.edu">Email instructor</a><a href="../../../index.htm">Faculty home page</a></p>
+        </section>
+        <section class="info-panel" aria-labelledby="key-dates-heading">
+            <h2 id="key-dates-heading">Semester at a glance</h2>
+            <dl class="course-details"><dt>First class</dt><dd>January 11</dd><dt>No class</dt><dd>January 18; March 22 &amp; 24</dd><dt>Midterm</dt><dd>March 8, in class <span class="status">Tentative</span></dd><dt>Last class</dt><dd>April 28</dd><dt>Final exam</dt><dd>May 3–7 exam week; exact slot TBA</dd></dl>
+            <p class="small-note">University dates follow the <a href="https://catalog.uic.edu/ucat/academic-calendar/">UIC academic calendar</a>.</p>
+        </section>
+    </div>
+    <section class="course-description" aria-labelledby="about-heading">
+        <p class="eyebrow">About the course</p><h2 id="about-heading">From algorithm design to computational limits</h2>
+        <p>Learn standard methods for designing and analyzing algorithms, including greedy strategies, divide and conquer, and dynamic programming. We develop graph and network flow algorithms, prove correctness and running-time bounds, and use polynomial-time reductions and NP-completeness to understand computational intractability.</p>
+        <p><strong>Preparation:</strong> A grade of C or better in CS 251 or MCS 360; familiarity with discrete mathematics, data structures, sorting, searching, graph traversals, and running-time analysis.</p>
+        <p><strong>Textbook:</strong> Jon Kleinberg and Éva Tardos, <cite>Algorithm Design</cite> (Addison-Wesley, 2006). “KT” in the schedule refers to sections of this book.</p>
+    </section>
+    <section class="content-section" aria-labelledby="course-schedule">
+        <div class="section-heading"><div><p class="eyebrow">01 / Lecture plan</p><h2 id="course-schedule" tabindex="-1">Detailed course schedule</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">Monday and Wednesday, 9:30–11:00 am, LCC C001. Topics, homework dates, and the midterm date are tentative and may be adjusted as the course progresses. Holiday dates are fixed by the university calendar.</p>
+        <div class="table-responsive" role="region" aria-label="Spring 2027 lecture schedule" tabindex="0"><table class="schedule-table">
+            <caption class="visually-hidden">CS 401 Spring 2027: lecture topics, reading sections, materials, and homework milestones</caption>
+            <thead><tr><th scope="col">Week / date</th><th scope="col">Topic &amp; course section</th><th scope="col">Reading</th><th scope="col">Materials</th><th scope="col">Milestones</th></tr></thead><tbody>
+            <tr><th scope="row"><span class="week-label">Week 1</span><time datetime="2027-01-11">Mon, Jan 11</time></th><td>Course introduction; stable matching<br><a class="section-link" href="#foundations">Course section &amp; all materials</a></td><td>KT §1.1</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01StableMatching.pdf">Slides</a><br><a href="../cs401spring22/classnotes/Intro.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 1</span><time datetime="2027-01-13">Wed, Jan 13</time></th><td>Gale–Shapley: correctness, termination, and optimality<br><a class="section-link" href="#foundations">Course section &amp; all materials</a></td><td>KT §§1.1–1.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01StableMatching.pdf">Slides</a><br><a href="../cs401spring22/classnotes/StableMatching.pdf">Class notes</a></td><td></td></tr>
+            <tr class="holiday"><th scope="row"><span class="week-label">Week 2</span><time datetime="2027-01-18">Mon, Jan 18</time></th><td colspan="4">Martin Luther King Jr. Day — no class</td></tr>
+            <tr><th scope="row"><span class="week-label">Week 2</span><time datetime="2027-01-20">Wed, Jan 20</time></th><td>Algorithm analysis: asymptotic notation and running time<br><a class="section-link" href="#foundations">Course section &amp; all materials</a></td><td>KT §§2.1–2.4</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/02AlgorithmAnalysis.pdf">Slides</a><br><a href="../cs401spring22/classnotes/AlgAnalysis.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 3</span><time datetime="2027-01-25">Mon, Jan 25</time></th><td>Recurrences, recursion trees, and the Master theorem<br><a class="section-link" href="#foundations">Course section &amp; all materials</a></td><td>KT §§2.4, 5.1–5.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/02AlgorithmAnalysis.pdf">Slides</a><br><a href="../cs401spring22/classnotes/02.1.MT2x2.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 3</span><time datetime="2027-01-27">Wed, Jan 27</time></th><td>Graphs: BFS, DFS, connectivity, and topological order<br><a class="section-link" href="#graphs">Course section &amp; all materials</a></td><td>KT §§3.1–3.6</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/03Graphs.pdf">Slides</a><br><a href="../cs401spring22/classnotes/Graph1.pdf">Class notes</a></td><td><a href="#hw1">HW 1 released</a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 4</span><time datetime="2027-02-01">Mon, Feb 1</time></th><td>Greedy design: interval scheduling and exchange arguments<br><a class="section-link" href="#greedy">Course section &amp; all materials</a></td><td>KT §§4.1–4.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsI.pdf">Slides</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 4</span><time datetime="2027-02-03">Wed, Feb 3</time></th><td>Greedy algorithms: minimizing lateness and optimal caching<br><a class="section-link" href="#greedy">Course section &amp; all materials</a></td><td>KT §§4.2–4.3</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsI.pdf">Slides</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 5</span><time datetime="2027-02-08">Mon, Feb 8</time></th><td>Shortest paths: Dijkstra’s algorithm<br><a class="section-link" href="#greedy">Course section &amp; all materials</a></td><td>KT §4.4</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsII.pdf">Slides</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 5</span><time datetime="2027-02-10">Wed, Feb 10</time></th><td>Minimum spanning trees: cut property, Prim, and Kruskal<br><a class="section-link" href="#greedy">Course section &amp; all materials</a></td><td>KT §§4.5–4.6</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsII.pdf">Slides</a><br><a href="../cs401spring22/classnotes/classnote_10.pdf">Class notes</a></td><td><a href="#hw1"><strong>HW 1 due, 9:29 am</strong></a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 6</span><time datetime="2027-02-15">Mon, Feb 15</time></th><td>Divide and conquer: merge sort and recurrences<br><a class="section-link" href="#divide-conquer">Course section &amp; all materials</a></td><td>KT §§5.1–5.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_10_1.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 6</span><time datetime="2027-02-17">Wed, Feb 17</time></th><td>Divide and conquer: counting inversions and closest pairs<br><a class="section-link" href="#divide-conquer">Course section &amp; all materials</a></td><td>KT §§5.3–5.4</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_10_3.pdf">Class notes</a></td><td><a href="#hw2">HW 2 released</a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 7</span><time datetime="2027-02-22">Mon, Feb 22</time></th><td>Dynamic programming: weighted interval scheduling<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §§6.1–6.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingI.pdf">Slides</a><br><a href="../cs401spring22/classnotes/Dp1.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 7</span><time datetime="2027-02-24">Wed, Feb 24</time></th><td>Dynamic programming: segmented least squares and knapsack<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §§6.3–6.4</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingI.pdf">Slides</a><br><a href="../cs401spring22/classnotes/Dp1.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 8</span><time datetime="2027-03-01">Mon, Mar 1</time></th><td>Dynamic programming: RNA secondary structure<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §6.5</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingI.pdf">Slides</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 8</span><time datetime="2027-03-03">Wed, Mar 3</time></th><td>Midterm review: foundations through divide and conquer</td><td></td><td><a href="#course-sections">Review materials</a></td><td><a href="#hw2"><strong>HW 2 due, 9:29 am</strong></a></td></tr>
+            <tr class="exam-row"><th scope="row"><span class="week-label">Week 9</span><time datetime="2027-03-08">Mon, Mar 8</time></th><td>Midterm exam — in class, 9:30–11:00 am<br><span class="small-note">Tentative · LCC C001 · Foundations through divide and conquer</span></td><td></td><td></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 9</span><time datetime="2027-03-10">Wed, Mar 10</time></th><td>Dynamic programming: sequence alignment and space efficiency<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §§6.6–6.7</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingII.pdf">Slides</a><br><a href="../cs401spring22/classnotes/DPII-sequencealignment.pdf">Class notes</a></td><td><a href="#hw3">HW 3 released</a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 10</span><time datetime="2027-03-15">Mon, Mar 15</time></th><td>Shortest paths with negative edges: Bellman–Ford<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §§6.8–6.9</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingII.pdf">Slides</a><br><a href="../cs401spring22/classnotes/DPII-BELLMANFORD.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 10</span><time datetime="2027-03-17">Wed, Mar 17</time></th><td>Shortest-path applications and negative-cycle detection<br><a class="section-link" href="#dynamic-programming">Course section &amp; all materials</a></td><td>KT §§6.9–6.10</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingII.pdf">Slides</a><br><a href="../cs401spring22/classnotes/DPII-BELLMANFORD.pdf">Class notes</a></td><td></td></tr>
+            <tr class="holiday"><th scope="row"><span class="week-label">Week 11</span><time datetime="2027-03-22">Mon, Mar 22</time></th><td colspan="4">Spring vacation — no class</td></tr>
+            <tr class="holiday"><th scope="row"><span class="week-label">Week 11</span><time datetime="2027-03-24">Wed, Mar 24</time></th><td colspan="4">Spring vacation — no class</td></tr>
+            <tr><th scope="row"><span class="week-label">Week 12</span><time datetime="2027-03-29">Mon, Mar 29</time></th><td>Network flow: residual graphs and augmenting paths<br><a class="section-link" href="#network-flow">Course section &amp; all materials</a></td><td>KT §§7.1–7.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf">Slides</a><br><a href="../cs401spring22/classnotes/NetworkFlow.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 12</span><time datetime="2027-03-31">Wed, Mar 31</time></th><td>Ford–Fulkerson, integrality, and max-flow/min-cut<br><a class="section-link" href="#network-flow">Course section &amp; all materials</a></td><td>KT §§7.2–7.3</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf">Slides</a><br><a href="../cs401spring22/classnotes/NetworkFlow.pdf">Class notes</a></td><td><a href="#hw3"><strong>HW 3 due, 9:29 am</strong></a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 13</span><time datetime="2027-04-05">Mon, Apr 5</time></th><td>Efficient augmenting paths and flow analysis<br><a class="section-link" href="#network-flow">Course section &amp; all materials</a></td><td>KT §7.3</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_11_7.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 13</span><time datetime="2027-04-07">Wed, Apr 7</time></th><td>Flow applications: bipartite matching and disjoint paths<br><a class="section-link" href="#network-flow">Course section &amp; all materials</a></td><td>KT §§7.5–7.6</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowII.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_11_12.pdf">Class notes</a></td><td><a href="#hw4">HW 4 released</a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 14</span><time datetime="2027-04-12">Mon, Apr 12</time></th><td>Circulations, demands, lower bounds, and image segmentation<br><a class="section-link" href="#network-flow">Course section &amp; all materials</a></td><td>KT §§7.7–7.8</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowII.pdf">Slides</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 14</span><time datetime="2027-04-14">Wed, Apr 14</time></th><td>Intractability and polynomial-time reductions<br><a class="section-link" href="#np-completeness">Course section &amp; all materials</a></td><td>KT §§8.1–8.2</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityI.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_11_19.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 15</span><time datetime="2027-04-19">Mon, Apr 19</time></th><td>Reductions: 3-SAT, independent set, and vertex cover<br><a class="section-link" href="#np-completeness">Course section &amp; all materials</a></td><td>KT §§8.1–8.3</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityI.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_11_21.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 15</span><time datetime="2027-04-21">Wed, Apr 21</time></th><td>Efficient certifiers; P, NP, and NP-completeness<br><a class="section-link" href="#np-completeness">Course section &amp; all materials</a></td><td>KT §§8.3–8.4</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityII.pdf">Slides</a><br><a href="../cs401spring22/classnotes/NPCOMPLETENESS%20.pdf">Class notes</a></td><td></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 16</span><time datetime="2027-04-26">Mon, Apr 26</time></th><td>NP-complete problems and reduction design<br><a class="section-link" href="#np-completeness">Course section &amp; all materials</a></td><td>KT §§8.4–8.5</td><td><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityII.pdf">Slides</a><br><a href="../cs401fall19/classnotes/classnote_12_3.pdf">Class notes</a></td><td><a href="#hw4"><strong>HW 4 due, 9:29 am</strong></a></td></tr>
+            <tr><th scope="row"><span class="week-label">Week 16</span><time datetime="2027-04-28">Wed, Apr 28</time></th><td>Course synthesis and final exam review</td><td></td><td><a href="#course-sections">Review materials</a></td><td></td></tr>
+            <tr class="exam-row"><th scope="row">May 3–7</th><td colspan="4"><strong>Final examination week.</strong> Exact date, time, and room will be announced after the university exam assignment is confirmed.</td></tr>
+            </tbody></table></div>
+    </section>
+    <section class="content-section" aria-labelledby="course-sections">
+        <div class="section-heading"><div><p class="eyebrow">02 / Learning materials</p><h2 id="course-sections" tabindex="-1">Course sections &amp; materials</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">The sequence follows the Spring 2022 and Fall 2019 offerings. Class notes retain their original semester; slides are Kevin Wayne’s materials accompanying Kleinberg and Tardos.</p>
+        <nav class="module-nav" aria-label="Course sections">
+            <a href="#foundations">01 / Foundations &amp; stable matching</a>
+            <a href="#graphs">02 / Graphs</a>
+            <a href="#greedy">03 / Greedy algorithms</a>
+            <a href="#divide-conquer">04 / Divide and conquer</a>
+            <a href="#dynamic-programming">05 / Dynamic programming</a>
+            <a href="#network-flow">06 / Network flow</a>
+            <a href="#np-completeness">07 / NP-completeness &amp; reductions</a>
+        </nav>
+        <div class="module-grid">
+            <section class="info-panel module-panel" aria-labelledby="foundations">
+                <p class="eyebrow">Section 01 · KT §§1.1–1.2, 2.1–2.4</p><h3 id="foundations" tabindex="-1">Foundations &amp; stable matching</h3><p>Problem formulation, Gale–Shapley, correctness, asymptotic analysis, and recurrences.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01StableMatching.pdf">Stable matching</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/02AlgorithmAnalysis.pdf">Algorithm analysis</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01DemoGaleShapley.pdf">Gale–Shapley demo</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/Intro.pdf">Introduction</a></li>
+                    <li><a href="../cs401spring22/classnotes/StableMatching.pdf">Stable matching</a></li>
+                    <li><a href="../cs401spring22/classnotes/AlgAnalysis.pdf">Analysis I</a></li>
+                    <li><a href="../cs401spring22/classnotes/AlgAnalysis2.pdf">Analysis II</a></li>
+                    <li><a href="../cs401spring22/classnotes/02.1.MT2x2.pdf">Recurrences</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_9_5.pdf">Recurrences (2019)</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="graphs">
+                <p class="eyebrow">Section 02 · KT §§3.1–3.6</p><h3 id="graphs" tabindex="-1">Graphs</h3><p>Graph representations, connectivity, BFS, DFS, bipartiteness, and topological ordering.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/03Graphs.pdf">Graphs</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/Graph1.pdf">Graphs</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_9_10.pdf">Graphs I (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_9_13.pdf">Graphs II (2019)</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="greedy">
+                <p class="eyebrow">Section 03 · KT §§4.1–4.6</p><h3 id="greedy" tabindex="-1">Greedy algorithms</h3><p>Interval scheduling, exchange arguments, caching, shortest paths, and minimum spanning trees.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsI.pdf">Greedy I</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04GreedyAlgorithmsII.pdf">Greedy II</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04DemoDijkstra.pdf">Dijkstra demo</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/04DemoMST.pdf">MST demo</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/classnote_10.pdf">Greedy and MST</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="divide-conquer">
+                <p class="eyebrow">Section 04 · KT §§5.1–5.4</p><h3 id="divide-conquer" tabindex="-1">Divide and conquer</h3><p>Merge sort, recurrence analysis, counting inversions, and closest pairs.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerI.pdf">Divide and conquer I</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/05DivideAndConquerII.pdf">Divide and conquer II</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401fall19/classnotes/classnote_10_1.pdf">Divide and conquer I (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_10_3.pdf">Divide and conquer II (2019)</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="dynamic-programming">
+                <p class="eyebrow">Section 05 · KT §§6.1–6.10</p><h3 id="dynamic-programming" tabindex="-1">Dynamic programming</h3><p>Weighted interval scheduling, segmented least squares, knapsack, RNA secondary structure, sequence alignment, and Bellman–Ford.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingI.pdf">Dynamic programming I</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/06DynamicProgrammingII.pdf">Dynamic programming II</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/Dp1.pdf">Scheduling and knapsack</a></li>
+                    <li><a href="../cs401spring22/classnotes/DPII-sequencealignment.pdf">Sequence alignment</a></li>
+                    <li><a href="../cs401spring22/classnotes/DPII-BELLMANFORD.pdf">Bellman–Ford</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_10_8.pdf">DP introduction (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_10_10.pdf">DP examples (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_10_15.pdf">DP design (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_10_17.pdf">DP applications (2019)</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="network-flow">
+                <p class="eyebrow">Section 06 · KT §§7.1–7.8</p><h3 id="network-flow" tabindex="-1">Network flow</h3><p>Residual networks, Ford–Fulkerson, max-flow/min-cut, efficient augmenting paths, matching, disjoint paths, and circulations.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf">Network flow I</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowII.pdf">Network flow II</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07DemoFordFulkerson.pdf">Ford–Fulkerson demo</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/NetworkFlow.pdf">Network flow</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_11_7.pdf">Flow I (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_11_12.pdf">Flow II (2019)</a></li>
+                </ul>
+            </section>
+            <section class="info-panel module-panel" aria-labelledby="np-completeness">
+                <p class="eyebrow">Section 07 · KT §§8.1–8.5</p><h3 id="np-completeness" tabindex="-1">NP-completeness &amp; reductions</h3><p>Polynomial-time reductions, independent set, vertex cover, SAT, efficient certifiers, NP-hardness, and NP-completeness.</p>
+                <h4>Slides &amp; demonstrations</h4><ul class="material-list">
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityI.pdf">Intractability I</a></li>
+                    <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/08IntractabilityII.pdf">Intractability II</a></li>
+                </ul><h4>Archived class notes</h4><ul class="material-list">
+                    <li><a href="../cs401spring22/classnotes/NPCOMPLETENESS%20.pdf">NP-completeness</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_11_19.pdf">Reductions I (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_11_21.pdf">Reductions II (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_11_26.pdf">NP-completeness (2019)</a></li>
+                    <li><a href="../cs401fall19/classnotes/classnote_12_3.pdf">NP-hard problems (2019)</a></li>
+                </ul>
+            </section>
+        </div>
+    </section>
+    <section class="content-section" aria-labelledby="assignments">
+        <div class="section-heading"><div><p class="eyebrow">03 / Important dates</p><h2 id="assignments" tabindex="-1">Assignments &amp; exams</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <p class="section-intro">Tentative homework plan. All deadlines are at <strong>9:29 am Chicago time</strong>, immediately before class. Problem statements and submission instructions will be provided through the course learning management system.</p>
+        <div class="table-responsive" role="region" aria-label="Homework release dates and deadlines" tabindex="0"><table class="assignment-table"><thead><tr><th scope="col">Assignment</th><th scope="col">Coverage</th><th scope="col">Release</th><th scope="col">Deadline</th></tr></thead><tbody>
+            <tr id="hw1"><th scope="row">Homework 1</th><td>Stable matching, analysis, and graphs</td><td><time datetime="2027-01-27">Wed, Jan 27</time></td><td><time datetime="2027-02-10">Wed, Feb 10</time><br><strong>9:29 am</strong></td></tr>
+            <tr id="hw2"><th scope="row">Homework 2</th><td>Greedy algorithms and divide and conquer</td><td><time datetime="2027-02-17">Wed, Feb 17</time></td><td><time datetime="2027-03-03">Wed, Mar 3</time><br><strong>9:29 am</strong></td></tr>
+            <tr id="hw3"><th scope="row">Homework 3</th><td>Dynamic programming and shortest paths</td><td><time datetime="2027-03-10">Wed, Mar 10</time></td><td><time datetime="2027-03-31">Wed, Mar 31</time><br><strong>9:29 am</strong></td></tr>
+            <tr id="hw4"><th scope="row">Homework 4</th><td>Network flow and NP-completeness</td><td><time datetime="2027-04-07">Wed, Apr 7</time></td><td><time datetime="2027-04-26">Mon, Apr 26</time><br><strong>9:29 am</strong></td></tr>
+        </tbody></table></div>
+        <div class="overview-grid">
+            <section class="info-panel"><h3>Midterm exam <span class="status">Tentative</span></h3><p><strong>Monday, March 8, 2027 · 9:30–11:00 am</strong><br>Lecture Center Building C, Room C001.</p><p>Coverage: stable matching, algorithm analysis, graphs, greedy algorithms, and divide and conquer. Review in class on March 3.</p></section>
+            <section class="info-panel"><h3>Final exam</h3><p><strong>University exam week: May 3–7, 2027.</strong></p><p>The exact exam slot and room are to be announced. Final review is scheduled for April 28.</p></section>
+        </div>
+    </section>
+    <section class="content-section" aria-labelledby="resources">
+        <div class="section-heading"><div><p class="eyebrow">04 / References &amp; archives</p><h2 id="resources" tabindex="-1">Course resources</h2></div><a class="back-link" href="#top">Back to top ↑</a></div>
+        <div class="overview-grid">
+            <section class="info-panel"><h3>Reading &amp; slides</h3><ul class="resource-links">
+                <li><a href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/">Kleinberg–Tardos lecture slides <span>Kevin Wayne</span></a></li>
+                <li><a href="../cs401spring22/CS401_Course_Topics.pdf">Course topics from Spring 2022 <span>PDF</span></a></li>
+                <li><a href="https://catalog.uic.edu/ucat/academic-calendar/">UIC academic calendar <span>2026–2027</span></a></li>
+            </ul><p class="small-note resource-note">Additional reference: Cormen, Leiserson, Rivest, and Stein, <cite>Introduction to Algorithms</cite> (CLRS). KT section numbers above follow the 2006 textbook.</p></section>
+            <section class="info-panel"><h3>Previous offerings</h3><ul class="resource-links">
+                <li><a href="../cs401spring22/index.html">Spring 2022 course page <span>Archive</span></a></li>
+                <li><a href="../cs401fall19/index.html">Fall 2019 course page <span>Archive</span></a></li>
+                <li><a href="../cs401spring22/CS401_Syllabus_S22.pdf">Spring 2022 syllabus <span>Historical PDF</span></a></li>
+                <li><a href="../cs401fall19/CS401_Syllabus_Fall19.pdf">Fall 2019 syllabus <span>Historical PDF</span></a></li>
+            </ul><p class="small-note resource-note">Archived syllabi describe prior offerings. Meeting details and the tentative Spring 2027 schedule are listed on this page.</p></section>
+        </div>
+        <p class="small-note">Course materials build on previous offerings by Abolfazl Asudeh and the course materials of Tanya Berger-Wolf and Sevag Gharibian.</p>
+    </section>
+</main>
+<footer class="page-width course-footer"><span>CS 401 · Computer Algorithms I · Spring 2027</span><a href="../../sections.html">All courses</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
