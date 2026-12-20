@@ -153,7 +153,8 @@ a:hover {
     overflow-y: auto;
 }
 
-.people-scroll:focus-visible {
+.people-scroll:focus-visible,
+.highlight-scroll:focus-visible {
     outline: 2px solid var(--blue);
     outline-offset: -3px;
     border-radius: inherit;
@@ -243,114 +244,48 @@ a:hover {
     font-weight: 500;
 }
 
-.featured-projects-card {
-    border-color: #b8cbe0;
-    box-shadow: 0 18px 40px rgba(0, 39, 76, 0.12);
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-top: 0.75rem;
 }
 
-.featured-projects-header {
-    align-items: end;
-    border-bottom: 0;
-    background: linear-gradient(135deg, #00274c 0%, #0c4f85 100%);
-    color: #ffffff;
+.highlight-card {
+    min-width: 0;
+    overflow: hidden;
+    font-size: 0.8125rem;
+    line-height: 1.4;
 }
 
-.featured-projects-header > div {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
+.highlight-card .card-body {
+    padding: 0.65rem;
 }
 
-.featured-projects-header > span {
-    color: rgba(255, 255, 255, 0.82);
+.highlight-scroll {
+    height: 10.5rem;
+    overflow-y: auto;
 }
 
-.section-kicker {
-    display: inline-flex;
-    align-items: center;
-    width: fit-content;
-    padding: 0.18rem 0.55rem;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffde8a;
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+.highlight-list li + li {
+    margin-top: 0.35rem;
+}
+
+.highlight-year {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.highlight-footer {
+    margin: 0.45rem 0 0;
+    color: var(--muted);
 }
 
 .comfortable-list,
-.project-list,
 .publication-list {
     margin: 0;
     padding-left: 1.2rem;
     line-height: 1.45;
-}
-
-.project-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.5rem;
-    padding-left: 0;
-    list-style: none;
-}
-
-.project-list li {
-    padding-right: 0;
-}
-
-.featured-projects-card .card-body {
-    padding: 0.65rem;
-    background:
-        radial-gradient(circle at top right, rgba(201, 138, 18, 0.1), transparent 32%),
-        linear-gradient(180deg, #fbfcfe 0%, #f4f7fb 100%);
-}
-
-.featured-projects-card .project-list li {
-    min-height: 100%;
-}
-
-.featured-projects-card .project-list a {
-    position: relative;
-    display: flex;
-    align-items: center;
-    min-height: 100%;
-    padding: 0.6rem 2.5rem 0.6rem 0.75rem;
-    border: 1px solid #d7e2ef;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.96);
-    box-shadow: 0 10px 22px rgba(16, 38, 64, 0.08);
-    color: var(--navy);
-    font-weight: 700;
-    line-height: 1.45;
-    text-decoration: none;
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background-color 0.2s;
-}
-
-.featured-projects-card .project-list a::after {
-    content: "\2197";
-    position: absolute;
-    top: 50%;
-    right: 0.65rem;
-    width: 1.5rem;
-    height: 1.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 999px;
-    background: #eef5ff;
-    color: var(--blue);
-    font-size: 0.875rem;
-    transform: translateY(-50%);
-}
-
-.featured-projects-card .project-list a:hover {
-    border-color: #a9c8e7;
-    background: #ffffff;
-    box-shadow: 0 16px 28px rgba(16, 38, 64, 0.14);
-    color: #0e4d7d;
-    transform: translateY(-2px);
 }
 
 .publications-scroll {
@@ -540,12 +475,6 @@ a:hover {
     font-size: 0.8125rem;
 }
 
-@media (max-width: 900px) {
-    .project-list {
-        grid-template-columns: 1fr;
-    }
-}
-
 @media (max-width: 639.98px) {
     .page-shell {
         width: calc(100% - 24px);
@@ -597,8 +526,8 @@ a:hover {
         margin-top: 0.25rem;
     }
 
-    .featured-projects-header {
-        align-items: start;
+    .highlights-grid {
+        grid-template-columns: 1fr;
     }
 
     .system-card {
